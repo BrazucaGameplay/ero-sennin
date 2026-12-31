@@ -1,6 +1,6 @@
 # Ero Sennin — conceito do jogo
 
-**Estado:** concepção em desenvolvimento; decisões registradas como aprovadas ou em aberto.  
+**Estado:** concepção em desenvolvimento; decisões registradas conforme forem aprovadas.  
 **Gênero:** visual novel / narrativa interativa / romance adulto.  
 **Ambientação escolhida:** fantasia isekai.  
 **Formato central:** texto, diálogos, escolhas e ilustrações.
@@ -9,9 +9,9 @@
 
 O jogador é invocado para outro mundo, um universo de fantasia. Nesse mundo vive o Ero Sennin, um sábio conhecido e respeitado, que está envelhecendo e precisa encontrar um novo discípulo para transmitir seus conhecimentos e, futuramente, passar-lhe o cargo.
 
-O protagonista torna-se o aprendiz do Ero Sennin. A partir dessa relação de mestre e discípulo, começa sua jornada para conhecer o mundo, aprender com o sábio e descobrir o que significa assumir esse título.
+O protagonista torna-se o aprendiz do Ero Sennin. A partir dessa relação de mestre e discípulo, começa sua jornada nesse mundo.
 
-A premissa está definida em seus elementos centrais. Ainda não foram definidos o motivo da invocação, a identidade de quem invocou o protagonista, a natureza dos ensinamentos do sábio nem os critérios para sucedê-lo.
+A história será desenvolvida gradualmente durante a criação do jogo. Não é necessário definir antecipadamente toda a mitologia, os reinos, a linhagem do sábio ou uma trama extensa. Novos detalhes serão acrescentados quando forem necessários para as cenas e personagens.
 
 ## 2. Visão do projeto
 
@@ -24,7 +24,7 @@ A proposta é manter o jogo simples de desenvolver e fácil de jogar, priorizand
 - **Narrativa em primeiro lugar:** o conteúdo principal é a história apresentada em texto.
 - **Escolhas simples:** em momentos específicos, o jogador escolhe uma resposta ou atitude.
 - **Personagens e relacionamentos:** as escolhas podem alterar o rumo das conversas e a relação com cada personagem.
-- **Mestre e discípulo:** o vínculo com o Ero Sennin é o ponto de partida da história e a razão inicial para o protagonista permanecer nesse mundo.
+- **Mestre e discípulo:** o vínculo com o Ero Sennin é o ponto de partida da história.
 - **Ilustrações:** imagens acompanham as cenas e podem ser desbloqueadas conforme o avanço narrativo.
 - **Baixa complexidade:** não adicionar sistemas que não contribuam diretamente para a experiência narrativa.
 
@@ -32,14 +32,14 @@ A proposta é manter o jogo simples de desenvolver e fácil de jogar, priorizand
 
 1. O jogador inicia ou continua a história.
 2. A narrativa apresenta o protagonista invocado e seu encontro com o Ero Sennin.
-3. O sábio aceita o protagonista como discípulo e passa a orientá-lo.
+3. O sábio aceita o protagonista como discípulo.
 4. O jogador acompanha cenas, diálogos e encontros com personagens do mundo.
 5. Em determinados momentos, aparecem opções de escolha.
 6. A escolha direciona a próxima parte da narrativa ou altera uma variável simples de relacionamento, quando necessário.
 7. O progresso é salvo para que o jogador possa continuar depois.
 8. Cenas e ilustrações já descobertas podem ser consultadas na galeria.
 
-Essa estrutura é uma proposta de fluxo narrativo; a sequência detalhada dos capítulos ainda será definida.
+A história e sua estrutura serão ampliadas aos poucos, conforme as cenas forem criadas. Evitar planejamento narrativo excessivo antes de haver necessidade prática.
 
 ## 5. Sistemas previstos
 
@@ -98,23 +98,19 @@ A organização visual, orientação de tela e estilo artístico ainda não fora
 
 ## 9. Decisões em aberto
 
-Não inventar respostas para os pontos abaixo. Definir em conjunto com o autor:
-- motivo da invocação do protagonista e identidade de quem o invocou;
-- nome, idade adulta, aparência e personalidade do protagonista;
-- nome, aparência, personalidade e passado do Ero Sennin;
-- quais conhecimentos o sábio transmite e o que significa herdar seu cargo;
-- se existe uma ameaça, profecia ou objetivo maior ligado à sucessão;
-- estrutura do mundo, reinos, raças e regras de magia;
-- quantidade inicial de personagens;
-- tom narrativo (comédia, aventura, romance e drama, e suas proporções);
-- perspectiva e estilo de escrita;
-- estilo visual e formato das ilustrações;
-- plataforma de execução e tecnologia;
-- modelo de desbloqueio das histórias e galeria;
-- política de salvamento e eventual sincronização.
+Definir somente quando forem necessárias durante a criação:
+- detalhes do protagonista e do Ero Sennin;
+- motivo da invocação;
+- personagens e histórias que surgirem;
+- detalhes do mundo e da fantasia;
+- estilo visual;
+- plataforma e tecnologia;
+- funcionamento final do salvamento e da galeria.
+
+Não criar uma lista extensa de decisões pendentes nem inventar respostas antecipadamente. Registrar novas definições à medida que forem aprovadas.
 
 ## 10. Princípio de escopo
 
-Começar com uma pequena história completa e poucas personagens. Validar o fluxo de leitura, escolhas, salvamento e galeria antes de ampliar o conteúdo. Preferir cenas reutilizáveis e dados organizados a sistemas complexos.
+Criar o jogo gradualmente, começando pelo fluxo básico de narrativa, escolhas e imagens. Expandir a história junto com a criação das cenas e personagens. Preferir soluções simples e evitar sistemas complexos.
 
-Este documento registra decisões já tomadas e propostas iniciais. Atualizá-lo quando o autor aprovar novas definições.
+Este documento registra somente o que já foi decidido e as diretrizes gerais. Atualizá-lo conforme o projeto evoluir.
