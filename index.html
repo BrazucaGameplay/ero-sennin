@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111018">
+  <meta name="description" content="Galeria de imagens de Harem Paradise.">
+  <title>Harem Paradise — Galeria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <section class="loading-screen" id="loading-screen" aria-label="Carregando galeria">
+      <img class="loading-art" src="loading-waifus-03.webp" alt="">
+      <div class="loading-shade"></div>
+      <div class="loading-content">
+        <span class="eyebrow">HAREM PARADISE</span>
+        <h1>Galeria</h1>
+        <p>Preparando sua coleção</p>
+        <div class="loading-track"><span></span></div>
+      </div>
+    </section>
+
+    <section class="gallery-screen is-hidden" id="gallery-screen">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Harem Paradise Galeria">
+          <span class="brand-mark">HP</span>
+          <span><strong>HAREM PARADISE</strong><small>GALERIA</small></span>
+        </a>
+        <div class="collection-count"><strong id="unlocked-count">0</strong><span>DESBLOQUEADAS</span></div>
+      </header>
+
+      <section class="intro-panel">
+        <div>
+          <span class="eyebrow">SUA COLEÇÃO</span>
+          <h1>Galeria de imagens</h1>
+          <p>Reviva os momentos e descubra novas imagens durante sua jornada.</p>
+        </div>
+        <div class="intro-decoration" aria-hidden="true">✦</div>
+      </section>
+
+      <nav class="filter-tabs" aria-label="Filtrar imagens">
+        <button class="filter-tab is-active" data-filter="all" type="button">Todas <span id="all-count">1</span></button>
+        <button class="filter-tab" data-filter="unlocked" type="button">Desbloqueadas</button>
+        <button class="filter-tab" data-filter="locked" type="button">Bloqueadas</button>
+      </nav>
+
+      <section class="gallery-grid" id="gallery-grid" aria-live="polite">
+        <article class="image-card" data-state="pending">
+          <div class="image-wrap">
+            <img src="waifu_800x450_q95.webp" alt="Imagem da slime" loading="lazy">
+            <span class="state-pill">Aguardando vínculo</span>
+          </div>
+          <div class="card-info">
+            <div><span class="card-kicker">COLEÇÃO • 001</span><h2>Slime</h2></div>
+            <span class="card-lock" aria-hidden="true">◇</span>
+          </div>
+          <p class="card-note">O desbloqueio será informado pelo jogo principal.</p>
+        </article>
+      </section>
+
+      <section class="empty-state is-hidden" id="empty-state">
+        <span>✧</span><h2>Nenhuma imagem nesta categoria</h2>
+        <p>As imagens disponíveis aparecerão aqui.</p>
+      </section>
+
+      <footer class="footer-note">O progresso e os desbloqueios são controlados por Harem Paradise.</footer>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
