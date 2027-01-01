@@ -1,14 +1,59 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "items": [
-    { "id": "diana", "name": "Diana", "image": "assets/waifus/portraits/diana.webp" },
-    { "id": "globina-xama", "name": "Globina Xamã", "image": "assets/waifus/portraits/globina-xama.webp" },
-    { "id": "goblin-waifu", "name": "Goblin", "image": "assets/waifus/portraits/goblin-waifu.webp" },
-    { "id": "hecathria", "name": "Hécathria", "image": "assets/waifus/portraits/hecathria.webp" },
-    { "id": "orc-waifu", "name": "Orc", "image": "assets/waifus/portraits/orc-waifu.webp" },
-    { "id": "sylvaria", "name": "Sylvaria", "image": "assets/waifus/portraits/sylvaria.webp" },
-    { "id": "thea", "name": "Thea", "image": "assets/waifus/portraits/thea.webp" },
-    { "id": "waifu-01", "name": "Waifu 01", "image": "assets/waifus/portraits/waifu-01.webp" },
-    { "id": "yuki", "name": "Yuki", "image": "assets/waifus/portraits/yuki.webp" }
+    {
+      "id": "diana",
+      "name": "Diana",
+      "category": "diana",
+      "image": "assets/waifus/diana/diana.webp"
+    },
+    {
+      "id": "globina-xama",
+      "name": "Globina Xamã",
+      "category": "globina-xama",
+      "image": "assets/waifus/globina-xama/globina-xama.webp"
+    },
+    {
+      "id": "goblin-waifu",
+      "name": "Goblin",
+      "category": "goblin-waifu",
+      "image": "assets/waifus/goblin-waifu/goblin-waifu.webp"
+    },
+    {
+      "id": "hecathria",
+      "name": "Hécathria",
+      "category": "hecathria",
+      "image": "assets/waifus/hecathria/hecathria.webp"
+    },
+    {
+      "id": "orc-waifu",
+      "name": "Orc",
+      "category": "orc-waifu",
+      "image": "assets/waifus/orc-waifu/orc-waifu.webp"
+    },
+    {
+      "id": "sylvaria",
+      "name": "Sylvaria",
+      "category": "sylvaria",
+      "image": "assets/waifus/sylvaria/sylvaria.webp"
+    },
+    {
+      "id": "thea",
+      "name": "Thea",
+      "category": "thea",
+      "image": "assets/waifus/thea/thea.webp"
+    },
+    {
+      "id": "waifu-01",
+      "name": "Waifu 01",
+      "category": "waifu-01",
+      "image": "assets/waifus/waifu-01/waifu-01.webp"
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki",
+      "category": "yuki",
+      "image": "assets/waifus/yuki/yuki.webp"
+    }
   ]
 }
