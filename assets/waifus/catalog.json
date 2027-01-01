@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    { "id": "diana", "name": "Diana", "image": "assets/waifus/portraits/diana.webp" },
+    { "id": "globina-xama", "name": "Globina Xamã", "image": "assets/waifus/portraits/globina-xama.webp" },
+    { "id": "goblin-waifu", "name": "Goblin", "image": "assets/waifus/portraits/goblin-waifu.webp" },
+    { "id": "hecathria", "name": "Hécathria", "image": "assets/waifus/portraits/hecathria.webp" },
+    { "id": "orc-waifu", "name": "Orc", "image": "assets/waifus/portraits/orc-waifu.webp" },
+    { "id": "sylvaria", "name": "Sylvaria", "image": "assets/waifus/portraits/sylvaria.webp" },
+    { "id": "thea", "name": "Thea", "image": "assets/waifus/portraits/thea.webp" },
+    { "id": "waifu-01", "name": "Waifu 01", "image": "assets/waifus/portraits/waifu-01.webp" },
+    { "id": "yuki", "name": "Yuki", "image": "assets/waifus/portraits/yuki.webp" }
+  ]
+}
